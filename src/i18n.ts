@@ -1,0 +1,163 @@
+export type Locale = 'es' | 'en'
+
+export const messages = {
+  es: {
+    // Nav
+    today: 'Hoy',
+    all: 'Todos',
+    newReminder: 'Nuevo recordatorio',
+    // Sections
+    next7days: 'Próximos 7 días',
+    onBrowserOpen: 'Al abrir el navegador',
+    // Empty states
+    emptyToday: 'Sin recordatorios para hoy',
+    emptyUpcoming: 'Nada programado',
+    emptyBrowserOpen: 'Ninguno',
+    emptyAll: 'No hay recordatorios pendientes',
+    noReminders: 'Sin recordatorios',
+    // Card
+    done: 'Hecho',
+    delete: 'Eliminar',
+    snoozed: 'pospuesto',
+    onBrowserOpenLabel: 'Al abrir el navegador',
+    // Form fields
+    fieldTitle: 'Título',
+    fieldUrl: 'URL',
+    fieldWhen: 'Cuándo',
+    fieldDatetime: 'Fecha y hora',
+    fieldPriority: 'Prioridad',
+    fieldNote: 'Nota',
+    // Form triggers
+    triggerDatetime: 'Fecha y hora',
+    triggerBrowserOpen: 'Al abrir navegador',
+    // Priorities
+    priorityUrgent: 'Urgente',
+    priorityNormal: 'Normal',
+    priorityLow: 'Baja',
+    // Form actions
+    save: 'Guardar',
+    cancel: 'Cancelar',
+    // Placeholders
+    placeholderTitle: '¿Qué quieres recordar?',
+    placeholderNote: 'Contexto adicional...',
+    // Undo toast
+    undoMessage: 'Recordatorio completado',
+    undoButton: 'Deshacer',
+    // Recurring trigger
+    triggerRecurring: 'Recurrente',
+    recurringFrequency: 'Frecuencia',
+    recurringTime: 'Hora',
+    recurringDayOfWeek: 'Día de la semana',
+    recurringDayOfMonth: 'Día del mes',
+    freqDaily: 'Diario',
+    freqWeekly: 'Semanal',
+    freqMonthly: 'Mensual',
+    weekDays: 'L,M,X,J,V,S,D',
+    recurringLabel: 'Recurrente',
+    // Settings panel
+    settings: 'Ajustes',
+    settingsTitle: 'Ajustes',
+    back: 'Volver',
+    sectionGeneral: 'General',
+    sectionPrivacy: 'Privacidad',
+    language: 'Idioma',
+    dailyNotification: 'Notificación diaria',
+    notificationTime: 'Hora',
+    exportData: 'Exportar mis datos',
+    // Trigger labels
+    triggerAtDatetime: '{date}',
+    triggerAtBrowserOpen: 'Al abrir el navegador',
+    triggerAtRecurring: 'Recurrente',
+    triggerAtDomainVisit: 'Al visitar {domain}',
+    triggerAtNewTab: 'Al abrir nueva pestaña',
+    triggerAtAfterDelay: 'Después de {time}',
+    // Search & tags
+    searchPlaceholder: 'Buscar recordatorios...',
+    filterByTag: 'Filtrar por etiqueta',
+    // Domain visit trigger
+    triggerDomainVisit: 'Al visitar dominio',
+    fieldDomain: 'Dominio',
+    placeholderDomain: 'ej: amazon.com',
+    onDomainVisit: 'Al visitar',
+    // Floating tab
+    floatingTab: 'Pestaña flotante',
+    // NL date input
+    nlPlaceholder: 'Ej: mañana a las 8pm, cada lunes...',
+    nlParseError: 'No pude interpretar eso. Usa el selector manual.',
+  },
+  en: {
+    today: 'Today',
+    all: 'All',
+    newReminder: 'New reminder',
+    next7days: 'Next 7 days',
+    onBrowserOpen: 'On browser open',
+    emptyToday: 'No reminders for today',
+    emptyUpcoming: 'Nothing scheduled',
+    emptyBrowserOpen: 'None',
+    emptyAll: 'No pending reminders',
+    noReminders: 'No reminders',
+    done: 'Done',
+    delete: 'Delete',
+    snoozed: 'snoozed',
+    onBrowserOpenLabel: 'On browser open',
+    fieldTitle: 'Title',
+    fieldUrl: 'URL',
+    fieldWhen: 'When',
+    fieldDatetime: 'Date & time',
+    fieldPriority: 'Priority',
+    fieldNote: 'Note',
+    triggerDatetime: 'Date & time',
+    triggerBrowserOpen: 'On browser open',
+    priorityUrgent: 'Urgent',
+    priorityNormal: 'Normal',
+    priorityLow: 'Low',
+    save: 'Save',
+    cancel: 'Cancel',
+    placeholderTitle: 'What do you want to remember?',
+    placeholderNote: 'Additional context...',
+    undoMessage: 'Reminder completed',
+    undoButton: 'Undo',
+    triggerRecurring: 'Recurring',
+    recurringFrequency: 'Frequency',
+    recurringTime: 'Time',
+    recurringDayOfWeek: 'Day of week',
+    recurringDayOfMonth: 'Day of month',
+    freqDaily: 'Daily',
+    freqWeekly: 'Weekly',
+    freqMonthly: 'Monthly',
+    weekDays: 'M,T,W,T,F,S,S',
+    recurringLabel: 'Recurring',
+    // Settings panel
+    settings: 'Settings',
+    settingsTitle: 'Settings',
+    back: 'Back',
+    sectionGeneral: 'General',
+    sectionPrivacy: 'Privacy',
+    language: 'Language',
+    dailyNotification: 'Daily notification',
+    notificationTime: 'Time',
+    exportData: 'Export my data',
+    // Trigger labels
+    triggerAtDatetime: '{date}',
+    triggerAtBrowserOpen: 'On browser open',
+    triggerAtRecurring: 'Recurring',
+    triggerAtDomainVisit: 'On visiting {domain}',
+    triggerAtNewTab: 'On new tab',
+    triggerAtAfterDelay: 'After {time}',
+    // Search & tags
+    searchPlaceholder: 'Search reminders...',
+    filterByTag: 'Filter by tag',
+    // Domain visit trigger
+    triggerDomainVisit: 'On domain visit',
+    fieldDomain: 'Domain',
+    placeholderDomain: 'e.g. amazon.com',
+    onDomainVisit: 'On domain visit',
+    // Floating tab
+    floatingTab: 'Floating tab',
+    // NL date input
+    nlPlaceholder: 'e.g. tomorrow at 8pm, every Monday...',
+    nlParseError: "Couldn't parse that. Use the manual selector.",
+  },
+} satisfies Record<Locale, Record<string, string>>
+
+export type MessageKey = keyof typeof messages.es
